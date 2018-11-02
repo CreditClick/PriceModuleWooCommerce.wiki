@@ -27,6 +27,7 @@ displayed that fits the consumer's spending limit.
 Please note that the CreditClick Price Module is only displayed on the product page when the
 product offered costs at least € 250 and up to € 1,000.
 
+.Example of the Price Module
 image::images/example.png[]
 
 === Compatibility of the Price Module
@@ -44,7 +45,6 @@ image::images/1_download.png[]
 
 
 == Installing the Price Module
-[[installation]]
 
 To install the CreditClick Price Module, log in to your WordPress webshop administrator backend.
 
@@ -52,23 +52,28 @@ To install the CreditClick Price Module, log in to your WordPress webshop admini
 
 . Click on the *Add New* button and *Upload Plugin* once redirected to the Plugin Install page.
 +
+.Add New
 image::images/2_addplugin.png[]
 
 
 . Click on *Choose File* and find/select the CreditClick Price Module archive in the file explorer and click *Open*.
 +
+.Upload Plugin
 image::images/3_uploadplugin.png[]
 . Click the *Install Now* button. You will get a message "Plugin installed successfully." if the plugin installation is a success.
 +
+.Install Plugin
 image::images/4_install.png[]
 
 . Click on the Activate Plugin button to activate the CreditClick Price Module.
 +
+.Activate Plugin
 image::images/5_activate.png[]
 
-== Configuring the Price Module
 
-To configure the module, please follow this steps:
+//== Configuring the Price Module
 
-== Upgrading from a previos version of the Price Module
+//To configure the module, please follow this steps:
+
+//== Upgrading from a previos version of the Price Module
 
