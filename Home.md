@@ -1,1 +1,3 @@
-Welcome to the PriceModuleWooCommerce wiki!
+== Installation Guide
+
+TODO
