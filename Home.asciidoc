@@ -1,12 +1,15 @@
+:toc:
+:toc-placement!:
 image::https://ecom.creditclick.eu/logo_rounded_med.png[]
 https://www.creditclick.eu[www.creditclick.eu]
 
 == Installation Guide WooCommerce Price Module
 :sectnums:
+This installation guide will help you setup the CreditClick Price Module in WooCommerce.
 
-<<installation, Jump to installation>>
+toc::[]
 
-== Before you start
+== Before you start with the Price Module
 As a web shop owner you are very familiar with the orienting customer who ultimately does not
 buy the product. A common reason is that at that moment the customer does not have the money
 available or simply does not want to pay the amount in one go. This is a missed opportunity for
@@ -26,13 +29,13 @@ product offered costs at least € 250 and up to € 1,000.
 
 image::images/example.png[]
 
-=== Compatibility
+=== Compatibility of the Price Module
 The CreditClick Price Module for WooCommerce is compatible with the following versions:
 
 - *WordPress* v4.0 or higher
 - *WooCommerce* v2.4.6 or higher
 
-== Download module
+== Download the Price Module
 To download the WooCommerce Price Module please visit
 our https://github.com/CreditClick/PriceModuleWooCommerce/releases[releases page on GitHub]
 and download the archive with the latest version to your computer.
@@ -40,7 +43,7 @@ and download the archive with the latest version to your computer.
 image::images/1_download.png[]
 
 
-== Installing the module
+== Installing the Price Module
 [[installation]]
 
 To install the CreditClick Price Module, log in to your WordPress webshop administrator backend.
@@ -62,4 +65,10 @@ image::images/4_install.png[]
 . Click on the Activate Plugin button to activate the CreditClick Price Module.
 +
 image::images/5_activate.png[]
+
+== Configuring the Price Module
+
+To configure the module, please follow this steps:
+
+== Upgrading from a previos version of the Price Module
 
