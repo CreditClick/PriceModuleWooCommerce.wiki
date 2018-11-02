@@ -1,0 +1,2 @@
+image::https://ecom.creditclick.eu/logo_rounded_med.png[]
+https://www.creditclick.eu[www.creditclick.eu]
