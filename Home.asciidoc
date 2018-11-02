@@ -1,3 +1,62 @@
-== Installation Guide
+== Installation Guide WooCommerce Price Module
+:sectnums:
 
-TODO
+<<installation, Jump to installation>>
+
+== Before you start
+As a web shop owner you are very familiar with the orienting customer who ultimately does not
+buy the product. A common reason is that at that moment the customer does not have the money
+available or simply does not want to pay the amount in one go. This is a missed opportunity for
+both the consumer and the webshop.
+
+Experience shows that only 5% of consumers return to your website to buy the product after
+leaving your page. In other words; 95% of potential buyers are not seen back. With offering
+instalment based payments or a continuous credit portfolio, you have reduced a significant reason
+for consumers not coming back.
+
+The Price Module that CreditClick offers, works conversion-enhancing, because it is already on the
+product page. Pay at once or pay X per month. This option is also displayed in the checkout
+environment. The 'From Costs' are automatically calculated automatically so that a price is always
+displayed that fits the consumer's spending limit.
+Please note that the CreditClick Price Module is only displayed on the product page when the
+product offered costs at least € 250 and up to € 1,000.
+
+image:images/example.png
+
+=== Compatibility
+The CreditClick Price Module for WooCommerce is compatible with the following versions:
+
+- *WordPress* v4.0 or higher
+- *WooCommerce* v2.4.6 or higher
+
+== Download module
+To download the WooCommerce Price Module please visit
+our https://github.com/CreditClick/PriceModuleWooCommerce/releases[releases page on GitHub]
+and download the archive with the latest version to your computer.
+
+image:images/1_download.png
+
+
+== Installing the module
+[installation]
+
+To install the CreditClick Price Module, log in to your WordPress webshop administrator backend.
+
+. Go to *Plugins* -> *Installed plugins* and make sure you have WooCommerce plugin installed.
+
+. Click on the *Add New* button and *Upload Plugin* once redirected to the Plugin Install page.
++
+image:images/2_addplugin.png
+
+
+. Click on *Choose File* and find/select the CreditClick Price Module archive in the file explorer and click *Open*.
++
+image:images/3_uploadplugin.png
+. Click the *Install Now* button. You will get a message "Plugin installed successfully." if the plugin installation is a success.
++
+image:images/4_install.png
+
+. Click on the Activate Plugin button to activate the CreditClick Price Module.
++
+image:images/5_activate.png
+
