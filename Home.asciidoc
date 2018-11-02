@@ -10,6 +10,7 @@ This installation guide will help you setup the CreditClick Price Module in WooC
 toc::[]
 
 == Before you start with the Price Module
+=== Introduction
 As a web shop owner you are very familiar with the orienting customer who ultimately does not
 buy the product. A common reason is that at that moment the customer does not have the money
 available or simply does not want to pay the amount in one go. This is a missed opportunity for
@@ -41,6 +42,7 @@ To download the WooCommerce Price Module please visit
 our https://github.com/CreditClick/PriceModuleWooCommerce/releases[releases page on GitHub]
 and download the archive with the latest version to your computer.
 
+.Download the package
 image::images/1_download.png[]
 
 
