@@ -1,0 +1,7 @@
+'''
+image::https://ecom.creditclick.eu/logo_rounded_med.png[]
+Contact us:
+
+https://www.creditclick.eu[www.creditclick.eu]
+
+mailto:support@creditclick.nl[Mail support]
