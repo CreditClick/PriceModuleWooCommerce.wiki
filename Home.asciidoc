@@ -1,5 +1,12 @@
 :toc:
 :toc-placement!:
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 image::https://ecom.creditclick.eu/logo_rounded_med.png[]
 https://www.creditclick.eu[www.creditclick.eu]
 
@@ -49,7 +56,7 @@ image::images/1_download.png[]
 == Installing the Price Module
 [IMPORTANT]
 ====
-=If you want to upgrade the plugin, please follow the steps described in <<Upgrading from a previous version of the Price Module>> first.
+If you want to upgrade the plugin, please follow the steps described in <<Upgrading from a previous version of the Price Module>> first.
 ====
 
 To install the CreditClick Price Module, log in to your WordPress webshop administrator backend.
