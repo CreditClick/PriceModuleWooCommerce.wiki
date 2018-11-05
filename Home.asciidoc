@@ -47,6 +47,10 @@ image::images/1_download.png[]
 
 
 == Installing the Price Module
+[IMPORTANT]
+====
+=If you want to upgrade the plugin, please follow the steps described in <<Upgrading from a previous version of the Price Module>> first.
+====
 
 To install the CreditClick Price Module, log in to your WordPress webshop administrator backend.
 
@@ -111,7 +115,7 @@ image::images/9_cart.png[]
 }
 ----
 
-== Upgrading from a previos version of the Price Module
+== Upgrading from a previous version of the Price Module
 We recommend always installing the latest version of the CreditClick Price Module for WooCommerce. We regularly update our extension modules for optimal compatibility.
 
 . Go to *Plugins* -> *Installed plugins*, find the CreditClick Price Module and click on *Deactivate*.
