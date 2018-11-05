@@ -1,4 +1,14 @@
-include::header.asciidoc[]
+:toc:
+:toc-placement!:
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+image::https://ecom.creditclick.eu/logo_rounded_med.png[]
+https://www.creditclick.eu[www.creditclick.eu]
 
 == Installation Guide WooCommerce Price Module
 :sectnums:
