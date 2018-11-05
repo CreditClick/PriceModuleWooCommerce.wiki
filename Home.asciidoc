@@ -102,14 +102,26 @@ image::images/9_cart.png[]
 
 [source,css]
 ----
-.cart_totals .cc-wrapper {
+.cart_totals .cc-wrapper .cc-btn {
     margin-bottom: 10px;
 }
 
-.product .cc-wrapper {
+.product .cc-wrapper .cc-btn {
     margin-bottom: 10px;
 }
 ----
 
-//== Upgrading from a previos version of the Price Module
+== Upgrading from a previos version of the Price Module
+We recommend always installing the latest version of the CreditClick Price Module for WooCommerce. We regularly update our extension modules for optimal compatibility.
 
+. Go to *Plugins* -> *Installed plugins*, find the CreditClick Price Module and click on *Deactivate*.
++
+.Deactivate plugin
+image::images/10_deactivate.png[]
+
+. Remove the module by clicking *Delete*.
++
+.Delete plugin
+image::images/11_delete.png[]
+
+. Follow the steps in <<Installing the Price Module>> to install the new version.
