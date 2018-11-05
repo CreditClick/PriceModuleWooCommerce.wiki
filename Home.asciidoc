@@ -57,11 +57,11 @@ To install the CreditClick Price Module, log in to your WordPress webshop admini
 .Add New
 image::images/2_addplugin.png[]
 
-
 . Click on *Choose File* and find/select the CreditClick Price Module archive in the file explorer and click *Open*.
 +
 .Upload Plugin
 image::images/3_uploadplugin.png[]
+
 . Click the *Install Now* button. You will get a message "Plugin installed successfully." if the plugin installation is a success.
 +
 .Install Plugin
@@ -73,9 +73,43 @@ image::images/4_install.png[]
 image::images/5_activate.png[]
 
 
-//== Configuring the Price Module
+== Configuring the Price Module
 
-//To configure the module, please follow this steps:
+To setup the CreditClick Price Module, log in to your WordPress webshop administrator backend.
+
+. Go to *Settings* -> *CreditClick Price Module*.
++
+.Price Module Settings
+image::images/6_settings.png[]
+
+. *Enable price module on overview pages* -> will enable button:
++
+.Enable price module on overview pages
+image::images/7_archivebutton.png[]
+
+. *Enable price module on product details(single) pages* -> will enable button:
++
+.Enable price module on product details(single) pages
+image::images/8_product.png[]
+
+. *Enable price module on cart page* -> will enable button:
++
+.Enable price module on cart page
+image::images/9_cart.png[]
+
+. The type of button is reserved for future use
+. You can also add your custom css to fit your own theme, for example:
+
+[source,css]
+----
+.cart_totals .cc-wrapper {
+    margin-bottom: 10px;
+}
+
+.product .cc-wrapper {
+    margin-bottom: 10px;
+}
+----
 
 //== Upgrading from a previos version of the Price Module
 
