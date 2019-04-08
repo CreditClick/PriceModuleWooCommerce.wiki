@@ -33,7 +33,15 @@ and in the shopping cart ("Pay at once or pay X per month").
 The estimated cost per month is calculated automatically and is explained to the consumer in compliance with the local credit regulation.
 
 Please note that the CreditClick Price Module is only displayed on the product page when the
-product offered costs at least € 250 and up to € 1,000.
+product offered amount is within the limits of the country.
+
+|===
+|  | Minimum amount | Maximum amount
+
+| The Netherlands | € 250,- | € 1000,-
+
+| Germany  | € 150,- | € 5000,-
+|===
 
 .Example of the Price Module
 image::images/example.png[]
@@ -108,7 +116,7 @@ image::images/8_product.png[]
 .Enable price module on cart page
 image::images/9_cart.png[]
 
-. The type of button is reserved for future use
+. The *Select Country* option will set the country for which the offer is displayed. The offer is specific to this country.
 . You can also add your custom css to fit your own theme, for example:
 
 [source,css]
