@@ -43,9 +43,6 @@ product offered amount is within the limits of the country.
 | Germany  | € 150,- | € 5000,-
 |===
 
-.Example of the Price Module
-image::images/example.png[]
-
 === Compatibility of the Price Module
 The CreditClick Price Module for WooCommerce is compatible with the following versions:
 
